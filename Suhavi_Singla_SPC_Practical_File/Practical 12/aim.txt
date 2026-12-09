@@ -1,0 +1,26 @@
+PRACTICAL 12
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Check an Armstrong number using for loop
+
+Aim / Objective:
+  Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+  Digit extraction using modulus/division and power calculation.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_12.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_12.c -o Practical_12
+  .\Practical_12

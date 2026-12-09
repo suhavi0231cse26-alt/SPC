@@ -1,0 +1,26 @@
+PRACTICAL 6
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Demonstrate data types, type modifiers and sizeof()
+
+Aim / Objective:
+  Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+  signed, unsigned, short and long integer types; sizeof operator.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_6.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_6.c -o Practical_6
+  .\Practical_6

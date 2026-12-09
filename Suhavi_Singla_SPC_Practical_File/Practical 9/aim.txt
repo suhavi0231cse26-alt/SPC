@@ -1,0 +1,26 @@
+PRACTICAL 9
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Evaluate the given equations
+
+Aim / Objective:
+  Write a program to evaluate each of the following equations. (i) V = u + at. (ii) S = ut + 1/2 at^2 (iii) T = 2*a + b*sqrt(c) (iv) H = sqrt(b^2 + p^2).
+
+Concept Used:
+  Operator precedence, associativity and mathematical expressions.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h, math.h)
+
+Files in This Folder:
+  Practical_9.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_9.c -o Practical_9 -lm
+  .\Practical_9

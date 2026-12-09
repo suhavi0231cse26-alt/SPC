@@ -1,0 +1,26 @@
+PRACTICAL 4
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Input name, age and marks in three subjects; display formatted details
+
+Aim / Objective:
+  Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+  Character/string input, integer input and formatted output using printf/scanf.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_4.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_4.c -o Practical_4
+  .\Practical_4

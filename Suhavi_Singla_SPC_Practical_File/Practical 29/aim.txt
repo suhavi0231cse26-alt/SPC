@@ -1,0 +1,26 @@
+PRACTICAL 29
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Store five employee records using array of structures and array within structure
+
+Aim / Objective:
+  Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+  Array of structures, input/output of records and field access.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_29.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_29.c -o Practical_29
+  .\Practical_29

@@ -1,0 +1,26 @@
+PRACTICAL 13
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Count digits and print the reverse of a number
+
+Aim / Objective:
+  Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+  Looping, modulus, integer division and digit accumulation.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_13.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_13.c -o Practical_13
+  .\Practical_13

@@ -1,0 +1,26 @@
+PRACTICAL 27
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Add two distances in inch and feet using structures
+
+Aim / Objective:
+  Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+  Structure members, normalization of inches and arithmetic on structures.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_27.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_27.c -o Practical_27
+  .\Practical_27

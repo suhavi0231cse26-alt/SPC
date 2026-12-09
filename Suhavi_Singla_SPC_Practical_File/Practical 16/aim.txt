@@ -1,0 +1,26 @@
+PRACTICAL 16
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Print the given star patterns
+
+Aim / Objective:
+  Write a program to print the right-angled and pyramid/inverted star patterns.
+
+Concept Used:
+  Nested loops to print right-angled and inverted star patterns.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_16.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_16.c -o Practical_16
+  .\Practical_16

@@ -1,0 +1,26 @@
+PRACTICAL 26
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Store and display multiple student details using structures
+
+Aim / Objective:
+  Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+  Structure declaration, structure variable, array of structures and field access.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_26.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_26.c -o Practical_26
+  .\Practical_26

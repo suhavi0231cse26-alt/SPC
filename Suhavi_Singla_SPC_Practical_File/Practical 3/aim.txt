@@ -1,0 +1,26 @@
+PRACTICAL 3
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Use macros and preprocessor directives
+
+Aim / Objective:
+  Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+  Use of #define, symbolic constants and standard header files.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_3.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_3.c -o Practical_3
+  .\Practical_3

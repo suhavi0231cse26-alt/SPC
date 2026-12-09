@@ -1,0 +1,26 @@
+PRACTICAL 8
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Find maximum using ternary operator and perform type casting
+
+Aim / Objective:
+  Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+  Nested if-else, relational comparisons and ternary operator.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_8.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_8.c -o Practical_8
+  .\Practical_8

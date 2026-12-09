@@ -1,0 +1,26 @@
+PRACTICAL 28
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Add two complex numbers using structures
+
+Aim / Objective:
+  Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+  Complex number structure, member access and real/imaginary addition.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_28.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_28.c -o Practical_28
+  .\Practical_28

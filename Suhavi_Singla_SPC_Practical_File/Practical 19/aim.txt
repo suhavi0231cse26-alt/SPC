@@ -1,0 +1,26 @@
+PRACTICAL 19
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Display prime numbers between intervals using a function
+
+Aim / Objective:
+  Write program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+  Function definition/call, parameters, return values and loop-based primality.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_19.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_19.c -o Practical_19
+  .\Practical_19

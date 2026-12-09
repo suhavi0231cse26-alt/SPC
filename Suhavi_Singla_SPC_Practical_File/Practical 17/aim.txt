@@ -1,0 +1,26 @@
+PRACTICAL 17
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Print the given multiplication pattern
+
+Aim / Objective:
+  Write the program to print the 6x6 formatted multiplication table pattern.
+
+Concept Used:
+  Nested loops and arithmetic to generate a formatted multiplication table.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_17.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_17.c -o Practical_17
+  .\Practical_17

@@ -1,0 +1,26 @@
+PRACTICAL 25
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Find the transpose of a matrix using arrays
+
+Aim / Objective:
+  Use array concept to find transpose of a Matrix.
+
+Concept Used:
+  Two-dimensional arrays and row-column interchange for transpose.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_25.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_25.c -o Practical_25
+  .\Practical_25

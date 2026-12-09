@@ -1,0 +1,26 @@
+PRACTICAL 1
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Install C compiler, set up IDE and run the first Hello, World! program
+
+Aim / Objective:
+  Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used:
+  Installation of GCC compiler, IDE setup, compilation, execution and program structure.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_1.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_1.c -o Practical_1
+  .\Practical_1

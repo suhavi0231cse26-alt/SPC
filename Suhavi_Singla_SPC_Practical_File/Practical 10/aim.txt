@@ -1,0 +1,26 @@
+PRACTICAL 10
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Calculate grades and display grade remarks using switch-case
+
+Aim / Objective:
+  Create a program that calculates grades based on marks using if-else-if and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+  Conditional statements and selection based on marks/grade.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_10.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_10.c -o Practical_10
+  .\Practical_10

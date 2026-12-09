@@ -1,0 +1,26 @@
+PRACTICAL 21
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Experiment with auto, static, register and extern variables
+
+Aim / Objective:
+  Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+  Storage classes and scope/lifetime using a function and global variable.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_21.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_21.c -o Practical_21
+  .\Practical_21

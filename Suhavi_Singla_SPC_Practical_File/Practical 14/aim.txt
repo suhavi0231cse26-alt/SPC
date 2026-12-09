@@ -1,0 +1,26 @@
+PRACTICAL 14
+========================================================================
+Course      : Structured Programming Concepts (26CSE0106)
+Student     : Suhavi Singla
+Roll No.    : 2610990231
+Class       : Group G13, Sem 1st, B.E. (CSE), Batch-2026
+Submitted To: Dr. Aakash, Assistant Professor, CSE, Chitkara University, Punjab
+
+Title:
+  Generate the Fibonacci series
+
+Aim / Objective:
+  Implement a program to generate the Fibonacci series.
+
+Concept Used:
+  Loop iteration and updating previous/current terms.
+
+Tools / Compiler Used:
+  GCC (MinGW C Compiler), VS Code / C Standard Library (stdio.h)
+
+Files in This Folder:
+  Practical_14.c, aim.txt
+
+Compilation & Execution:
+  gcc Practical_14.c -o Practical_14
+  .\Practical_14
